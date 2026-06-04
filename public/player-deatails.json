@@ -1,0 +1,152 @@
+[
+  {
+    "playerId": "P001",
+    "name": "Virat Kohli",
+    "country": "India",
+    "image": "https://static.cricbuzz.com/a/img/v1/152x152/i1/c170661/virat-kohli.jpg",
+    "role": "Batsman",
+    "battingType": "Right-hand Bat",
+    "bowlingType": "Right-arm Medium",
+    "biddingPrice": 2000000
+  },
+  {
+    "playerId": "P002",
+    "name": "Babar Azam",
+    "country": "Pakistan",
+    "image": "https://images.unsplash.com/photo-1517466787929-bc90951d0974?w=500",
+    "role": "Batsman",
+    "battingType": "Right-hand Bat",
+    "bowlingType": "Right-arm Off Break",
+    "biddingPrice": 1800000
+  },
+  {
+    "playerId": "P003",
+    "name": "Ben Stokes",
+    "country": "England",
+    "image": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=500",
+    "role": "All-Rounder",
+    "battingType": "Left-hand Bat",
+    "bowlingType": "Right-arm Fast Medium",
+    "biddingPrice": 2200000
+  },
+  {
+    "playerId": "P004",
+    "name": "Pat Cummins",
+    "country": "Australia",
+    "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=500",
+    "role": "Bowler",
+    "battingType": "Right-hand Bat",
+    "bowlingType": "Right-arm Fast",
+    "biddingPrice": 1900000
+  },
+  {
+    "playerId": "P005",
+    "name": "Shakib Al Hasan",
+    "country": "Bangladesh",
+    "image": "https://images.unsplash.com/photo-1504593811423-6dd665756598?w=500",
+    "role": "All-Rounder",
+    "battingType": "Left-hand Bat",
+    "bowlingType": "Left-arm Orthodox",
+    "biddingPrice": 1700000
+  },
+  {
+    "playerId": "P006",
+    "name": "Jos Buttler",
+    "country": "England",
+    "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500",
+    "role": "Wicket Keeper",
+    "battingType": "Right-hand Bat",
+    "bowlingType": "None",
+    "biddingPrice": 1600000
+  },
+  {
+    "playerId": "P007",
+    "name": "Rashid Khan",
+    "country": "Afghanistan",
+    "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=500",
+    "role": "Bowler",
+    "battingType": "Right-hand Bat",
+    "bowlingType": "Right-arm Leg Spin",
+    "biddingPrice": 2100000
+  },
+  {
+    "playerId": "P008",
+    "name": "Kane Williamson",
+    "country": "New Zealand",
+    "image": "https://images.unsplash.com/photo-1504257432389-52343af06ae3?w=500",
+    "role": "Batsman",
+    "battingType": "Right-hand Bat",
+    "bowlingType": "Right-arm Off Break",
+    "biddingPrice": 1750000
+  },
+  {
+    "playerId": "P009",
+    "name": "David Warner",
+    "country": "Australia",
+    "image": "https://images.unsplash.com/photo-1507591064344-4c6ce005b128?w=500",
+    "role": "Batsman",
+    "battingType": "Left-hand Bat",
+    "bowlingType": "Leg Break",
+    "biddingPrice": 1500000
+  },
+  {
+    "playerId": "P010",
+    "name": "Jasprit Bumrah",
+    "country": "India",
+    "image": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=500",
+    "role": "Bowler",
+    "battingType": "Right-hand Bat",
+    "bowlingType": "Right-arm Fast",
+    "biddingPrice": 2300000
+  },
+  {
+    "playerId": "P011",
+    "name": "Quinton de Kock",
+    "country": "South Africa",
+    "image": "https://images.unsplash.com/photo-1500048993953-d23a436266cf?w=500",
+    "role": "Wicket Keeper",
+    "battingType": "Left-hand Bat",
+    "bowlingType": "None",
+    "biddingPrice": 1400000
+  },
+  {
+    "playerId": "P012",
+    "name": "Andre Russell",
+    "country": "West Indies",
+    "image": "https://images.unsplash.com/photo-1506795660185-6f4ba0a64f1c?w=500",
+    "role": "All-Rounder",
+    "battingType": "Right-hand Bat",
+    "bowlingType": "Right-arm Fast",
+    "biddingPrice": 2000000
+  },
+  {
+    "playerId": "P013",
+    "name": "Trent Boult",
+    "country": "New Zealand",
+    "image": "https://images.unsplash.com/photo-1502767089025-6572583495b0?w=500",
+    "role": "Bowler",
+    "battingType": "Right-hand Bat",
+    "bowlingType": "Left-arm Fast Medium",
+    "biddingPrice": 1550000
+  },
+  {
+    "playerId": "P014",
+    "name": "Mohammad Rizwan",
+    "country": "Pakistan",
+    "image": "https://images.unsplash.com/photo-1499996860823-5214fcc65f8f?w=500",
+    "role": "Wicket Keeper",
+    "battingType": "Right-hand Bat",
+    "bowlingType": "None",
+    "biddingPrice": 1650000
+  },
+  {
+    "playerId": "P015",
+    "name": "Hardik Pandya",
+    "country": "India",
+    "image": "https://images.unsplash.com/photo-1503443207922-dff7d543fd0e?w=500",
+    "role": "All-Rounder",
+    "battingType": "Right-hand Bat",
+    "bowlingType": "Right-arm Fast Medium",
+    "biddingPrice": 2150000
+  }
+]
