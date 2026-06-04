@@ -32,14 +32,27 @@ function App() {
   // handle selected Player
   const [selectedPlayers, setSelectedPlayers] = useState([]);
   const handleChoosenPlayer = (player) => {
+    // Check if player is already in the team
+    if (selectedPlayers.some((p) => p.playerId === player.playerId)) {
+      toast.warn("Player already selected!");
+      return;
+    }
+
+    // Check for team limit (Max 6)
+    if (selectedPlayers.length >= 6) {
+      toast.error("You can only select up to 6 players!");
+      return;
+    }
+
+    // Check for sufficient coins
+    if (coins < player.biddingPrice) {
+      toast.error("Not enough coins in your account");
+      return;
+    }
+
     setSelectedPlayers([...selectedPlayers, player]);
     setCoins(coins - player.biddingPrice);
-    if (coins < player.biddingPrice) {
-      toast("Not enough coins in your account");
-    } else if (selectedPlayers.length === 6) {
-      toast("6 Players are added in the list");
-    }
-    return;
+    toast.success(`${player.name} added to your team!`);
   };
 
   // Handle remove selected players from the list
@@ -142,6 +155,7 @@ function App() {
                 player={player}
                 key={player.playerId}
                 handleChoosenPlayer={handleChoosenPlayer}
+                coins={coins}
                 isAlreadySelected={selectedPlayers.some(
                   (p) => p.playerId === player.playerId,
                 )}

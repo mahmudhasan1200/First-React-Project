@@ -1,6 +1,9 @@
 import { FaUser, FaFlag } from "react-icons/fa";
 
-const Player = ({ player, handleChoosenPlayer, isAlreadySelected }) => {
+const Player = ({ player, handleChoosenPlayer, isAlreadySelected, coins }) => {
+  // Determine if the player is unaffordable
+  const isTooExpensive = coins < player.biddingPrice;
+
   return (
     <div className="card bg-base-100 shadow-md border border-gray-200 p-4">
       {/* Image */}
@@ -51,13 +54,17 @@ const Player = ({ player, handleChoosenPlayer, isAlreadySelected }) => {
           </p>
 
           <button
-            disabled={isAlreadySelected}
+            disabled={isAlreadySelected || isTooExpensive}
             onClick={() => {
               handleChoosenPlayer(player);
             }}
-            className="btn btn-outline btn-sm"
+            className={`btn btn-sm ${isAlreadySelected ? "btn-disabled" : "btn-outline"}`}
           >
-            {isAlreadySelected ? "selected" : "Choose Player"}
+            {isAlreadySelected
+              ? "Selected"
+              : isTooExpensive
+                ? "Insufficient Coins"
+                : "Choose Player"}
           </button>
         </div>
       </div>
