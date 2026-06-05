@@ -96,7 +96,7 @@ function App() {
             <img src={bannerImg} alt="" />
           </div>
           <h1 className="font-bold text-[40px] text-white">
-            Assemble Your Ultimate Dream 11 Cricket Team
+            Assemble Your Ultimate Dream 6 Cricket Team
           </h1>
           <p className="font-medium text-2xl text-[#ffffffb3] mt-4 mb-6 ">
             Beyond Boundaries Beyond Limits
@@ -142,7 +142,7 @@ function App() {
                   : "bg-transparent text-gray-500 hover:text-black"
               }`}
             >
-              Selected ({selectedPlayers.length})
+              Selected ({selectedPlayers.length}/6)
             </button>
           </div>
         </div>
